@@ -3,7 +3,9 @@
 
 # **Repository Overview**
 
-This repository contains several programs that I have written while learning the Julia programming language.
+This repository contains several programs that I have written while learning the Julia programming language. 
+
+* /juliaacademy: this folder contains programs that I wrote to replicate and expand on the various courses offered by Julia Academy.
 
 # **About Julia**
 
