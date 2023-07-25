@@ -46,6 +46,12 @@ Julia aims to create an unprecedented combination of ease-of-use, power, and eff
 
 Source: https://docs.julialang.org/en/v1/
 
+# **Julia vs. Python**
+
+![Capture](https://github.com/albert-franks/julia/assets/131367497/ba6acc48-0a52-46e4-86dd-b1c81dab295f)
+
+
+
 # **Useful Sources**
 
 Official website: https://julialang.org/
