@@ -50,9 +50,19 @@ Source: https://docs.julialang.org/en/v1/
 
 ![Capture](https://github.com/albert-franks/julia/assets/131367497/ba6acc48-0a52-46e4-86dd-b1c81dab295f)
 
-Python is an interpreted, object-oriented, high-level and multi-paradigm programming language with dynamic semantics. An interpreted programming language cannot be translated directly by the machine. Instead, it must be read and executed by another program known as the interpreter. Along with other well known programming languages, it relies on objects containing data and code, such as lists, classes, tuples etc. Python simplifies the programming experience as the language makes abundant use of natural language keywords and limits the programmer's exposure to certain technical areas of the computing process, such as memory management. This makes Python one of the most important languages in the high-level group. Python supports multiple programming paradigms, i.e., approaches/styles to solve problems. Three typical paradigms that can be used when writing Python programs are: imperative, object-oriented and functional. The language was created in 1991 by Guido van Rossum as a successor to his previous language ABC. He took all the useful features and syntax of ABC to create a new language; Python.
+Python is an interpreted, object-oriented, high-level and multi-paradigm programming language with dynamic semantics. 
 
-Source: https://devathon.com/blog/julia-vs-python-which-programming-language-is-better/
+* **Interpreted:** a programming language that cannot be translated directly by the machine. Instead, it must be read and executed by another program known as the interpreter. 
+* **Object-oriented:** along with other well known programming languages, it relies on objects containing data and code, such as lists, classes, tuples etc. 
+* **High-level:** Python simplifies the programming experience as the language makes abundant use of natural language keywords and limits the programmer's exposure to certain technical areas of the computing process, such as memory management. Furthermore, Python is well known for its high-level built-in data structures that makes it an excellent choice for rapid application development and data analytics.
+* **Multi-paradigm:** Python supports multiple programming paradigms, i.e., approaches/styles to solve problems. Three typical paradigms that can be used when writing Python programs are: imperative, object-oriented and functional. 
+* **Dynamic semantics:** in programming languages like C variables can be imagined as memory slots where the programmer "puts" a value, e.g., `int j = 1`. In Python, variables can be seen as pointers to other slots where the programmer "puts" values. In this environment, the programmer is not forced to declare the variable itself and the "target", i.e., where the variable is pointing, can be dynamically updated, e.g., `j = 3` (line 10) and `j = "hello"` (line 20).
+
+Python was created in 1991 by Guido van Rossum as a successor to his previous language ABC. 
+
+Sources: 
+https://devathon.com/blog/julia-vs-python-which-programming-language-is-better/
+https://medium.com/pathtoai/what-makes-python-so-special-e458a185e2b8
 
 # **Useful Sources**
 
