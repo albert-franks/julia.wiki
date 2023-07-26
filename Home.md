@@ -50,7 +50,9 @@ Source: https://docs.julialang.org/en/v1/
 
 ![Capture](https://github.com/albert-franks/julia/assets/131367497/ba6acc48-0a52-46e4-86dd-b1c81dab295f)
 
+Python is an interpreted, object-oriented, high-level and multi-paradigm programming language with dynamic semantics. An interpreted programming language cannot be translated directly by the machine. Instead, it must be read and executed by another program known as the interpreter. Along with other well known programming languages, it relies on objects containing data and code, such as lists, classes, tuples etc. Python simplifies the programming experience as the language makes abundant use of natural language keywords and limits the programmer's exposure to certain technical areas of the computing process, such as memory management. This makes Python one of the most important languages in the high-level group. Python supports multiple programming paradigms, i.e., approaches/styles to solve problems. Three typical paradigms that can be used when writing Python programs are: imperative, object-oriented and functional. The language was created in 1991 by Guido van Rossum as a successor to his previous language ABC. He took all the useful features and syntax of ABC to create a new language; Python.
 
+Source: https://devathon.com/blog/julia-vs-python-which-programming-language-is-better/
 
 # **Useful Sources**
 
