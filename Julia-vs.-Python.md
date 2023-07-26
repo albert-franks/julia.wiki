@@ -1,6 +1,3 @@
-
-![Capture](https://github.com/albert-franks/julia/assets/131367497/ba6acc48-0a52-46e4-86dd-b1c81dab295f)
-
 Python is an interpreted, object-oriented, high-level and multi-paradigm programming language with dynamic semantics. 
 
 * **Interpreted:** a programming language that cannot be translated directly by the machine. Instead, it must be read and executed by another program known as the interpreter. 
@@ -24,6 +21,7 @@ Unsurprisingly, Julia excels in scientific computing. The language uses multiple
 * **Multi-threading:** multithreading is the ability of a single core in a multi-core processor to provide multiple threads of execution concurrently.
 * **Distributed processing:** a specific task can be broken up into functions, and the functions are dispersed across two or more interconnected processors.
 
+![Capture](https://github.com/albert-franks/julia/assets/131367497/ba6acc48-0a52-46e4-86dd-b1c81dab295f)
 
 Sources: 
 
