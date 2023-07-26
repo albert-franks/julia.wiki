@@ -60,7 +60,18 @@ Python is an interpreted, object-oriented, high-level and multi-paradigm program
 
 Python was created in 1991 by Guido van Rossum as a successor to his previous language ABC. 
 
+Julia was founded in 2009 and launched in 2012. Like Python, this younger programming language belong to the high-level languages family and relies on dynamic semantics. However, one of the key differences between Julia and Python lies on the fact that Julia is a compiled language that attains performances comparable to those of flagship statically typed languages like C++.
+
+
+
+As its four creators blatantly say it, Julia was created in the name of greed; to resolve the inadequacies of other programming languages while also integrating the unique and desirable features of the same languages. 
+
+While initially designed as a general-purpose [programming language](https://devathon.com/blog/rust-vs-go-which-programming-language-to-choose/), Julia greatly thrives at numerical and scientific computing. The language uses multiple dispatches as its central programming paradigm and supports parallelism in three primary levels, namely: Julia co-routines (green threading), multi-threading, and multi-core or distributed processing.
+
+Julia’s ease of use, speed, and appropriateness for big-data applications through its high-level support for cloud computing and parallelism have helped facilitate its growth quickly. The language, therefore, continues to appeal to new users.
+
 Sources: 
+
 https://devathon.com/blog/julia-vs-python-which-programming-language-is-better/
 https://medium.com/pathtoai/what-makes-python-so-special-e458a185e2b8
 
