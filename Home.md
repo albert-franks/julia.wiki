@@ -69,7 +69,7 @@ As stated by the leaders of the team behind Julia, this programming language was
 Unsurprisingly, Julia excels in scientific computing. The language uses multiple dispatches as its central programming paradigm and supports parallelism in three primary levels, namely: Julia co-routines (green threading), multi-threading, and multi-core or distributed processing.
 
 * **Multiple dispatches:** in this programming paradigm the programmer can define a function with multiple associated methods, each one covering a different combination of argument types. By building on this paradigm, Julia allows the programmer to obtain a high degree of abstraction, i.e., a function can be easily re-used in different circumstances, while maintaining a simple syntax with respect to other languages.
-* **Co-routines:** co-routines provides a clean and simple path for defining one or more tasks that can be executed through the program. A target function, e.g., an iterator-like that updates the value of an object, is wrapped in the `Task()` method which is later executed one or multiple times individually, i.e., via the `consume()` method, or through a standard loop.
+* **Co-routines:** co-routines provide a clean and simple path for defining one or more tasks that can be executed through the program. A target function, e.g., an iterator-like that updates the value of an object, is wrapped in the `Task()` method which is later executed one or multiple times individually, i.e., via the `consume()` method, or through a standard loop.
 * **Multi-threading:**
 * **Distributed processing:**
 
