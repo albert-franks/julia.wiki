@@ -1,7 +1,3 @@
-![Julia_Programming_Language_Logo svg](https://github.com/albert-franks/julia/assets/131367497/5b1bb608-a875-4c5d-b150-55cd8edb8de8)
-
-# **About Julia**
-
 The official Julia documentation offers the following presentation:
 
 Scientific computing has traditionally required the highest performance, yet domain experts have largely moved to slower dynamic languages for daily work. We believe there are many good reasons to prefer dynamic languages for these applications, and we do not expect their use to diminish. Fortunately, modern language design and compiler techniques make it possible to mostly eliminate the performance trade-off and provide a single environment productive enough for prototyping and efficient enough for deploying performance-intensive applications. The Julia programming language fills this role: it is a flexible dynamic language, appropriate for scientific and numerical computing, with performance comparable to traditional statically-typed languages.
