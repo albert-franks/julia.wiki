@@ -21,8 +21,8 @@ Unsurprisingly, Julia excels in scientific computing. The language uses multiple
 
 * **Multiple dispatches:** in this programming paradigm the programmer can define a function with multiple associated methods, each one covering a different combination of argument types. By building on this paradigm, Julia allows the programmer to obtain a high degree of abstraction, i.e., a function can be easily re-used in different circumstances, while maintaining a simple syntax with respect to other languages.
 * **Co-routines:** co-routines provide a clean and simple path for defining one or more tasks that can be executed through the program. A target function, e.g., an iterator-like that updates the value of an object, is wrapped in the `Task()` method which is later executed one or multiple times individually, i.e., via the `consume()` method, or through a standard loop.
-* **Multi-threading:**
-* **Distributed processing:**
+* **Multi-threading:** multithreading is the ability of a single core in a multi-core processor to provide multiple threads of execution concurrently.
+* **Distributed processing:** a specific task can be broken up into functions, and the functions are dispersed across two or more interconnected processors.
 
 
 Sources: 
@@ -30,3 +30,7 @@ Sources:
 https://devathon.com/blog/julia-vs-python-which-programming-language-is-better/
 
 https://medium.com/pathtoai/what-makes-python-so-special-e458a185e2b8
+
+https://en.wikipedia.org/wiki/Multithreading_(computer_architecture)
+
+https://www.ibm.com/docs/en/zvm/7.2?topic=considerations-distributed-processing
