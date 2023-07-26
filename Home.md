@@ -62,17 +62,22 @@ Python was created in 1991 by Guido van Rossum as a successor to his previous la
 
 Julia was founded in 2009 and launched in 2012. Like Python, this younger programming language belong to the high-level languages family and relies on dynamic semantics. However, one of the key differences between Julia and Python lies on the fact that Julia is a compiled language that attains performances comparable to those of flagship statically typed languages like C++.
 
+* **Compiled:** a programming language that does not required an interpreter program. Instead, the code is converted into a machine readable code that can be executed by the processor.
+* **High-performance:** a programming language that is capable of processing large datasets and solve complex problems at high speed when compared to alternative languages.
 
+As stated by the leaders of the team behind Julia, this programming language was created to resolve the inadequacies of other programming languages while also integrating the unique and desirable features of the same languages, i.e., high level and dynamic nature of Python while achieving performances that can compete with those of C++.
+Unsurprisingly, Julia excels in scientific computing. The language uses multiple dispatches as its central programming paradigm and supports parallelism in three primary levels, namely: Julia co-routines (green threading), multi-threading, and multi-core or distributed processing.
 
-As its four creators blatantly say it, Julia was created in the name of greed; to resolve the inadequacies of other programming languages while also integrating the unique and desirable features of the same languages. 
+* **Multiple dispatches:** in this programming paradigm the programmer can define a function with multiple associated methods, each one covering a different combination of argument types. By building on this paradigm, Julia allows the programmer to obtain a high degree of abstraction, i.e., a function can be easily re-used in different circumstances, while maintaining a simple syntax with respect to other languages.
+* **Co-routines:** co-routines provides a clean and simple path for defining one or more tasks that can be executed through the program. A target function, e.g., an iterator-like that updates the value of an object, is wrapped in the `Task()` method which is later executed one or multiple times individually, i.e., via the `consume()` method, or through a standard loop.
+* **Multi-threading:**
+* **Distributed processing:**
 
-While initially designed as a general-purpose [programming language](https://devathon.com/blog/rust-vs-go-which-programming-language-to-choose/), Julia greatly thrives at numerical and scientific computing. The language uses multiple dispatches as its central programming paradigm and supports parallelism in three primary levels, namely: Julia co-routines (green threading), multi-threading, and multi-core or distributed processing.
-
-Julia’s ease of use, speed, and appropriateness for big-data applications through its high-level support for cloud computing and parallelism have helped facilitate its growth quickly. The language, therefore, continues to appeal to new users.
 
 Sources: 
 
 https://devathon.com/blog/julia-vs-python-which-programming-language-is-better/
+
 https://medium.com/pathtoai/what-makes-python-so-special-e458a185e2b8
 
 # **Useful Sources**
